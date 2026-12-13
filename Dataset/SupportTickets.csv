@@ -1,0 +1,241 @@
+﻿TicketID,UserID,RideID,IssueType,OpenDate,CloseDate,Status,ResolutionDays
+T4000,U1171,R3907,Payment Issue,24-Mar-2025,30-Jul-2025,Resolved,128
+T4001,U1569,R6029,Other,18-Jun-2025,30-Jul-2025,Resolved,42
+T4002,U1413,R2949,Overcharging,28-May-2025,29-Jul-2025,Pending,62
+T4003,U1007,R2749,Other,20-Jul-2025,29-Jul-2025,Pending,9
+T4004,U1362,R2541,Driver Misbehavior,05-Jul-2025,30-Jul-2025,Resolved,25
+T4005,U1375,R2468,Other,15-Jul-2025,31-Jul-2025,Resolved,16
+T4006,U1575,R3503,Overcharging,09-Jun-2025,29-Jul-2025,Resolved,50
+T4007,U1326,R6118,Overcharging,13-Feb-2025,31-Jul-2025,Pending,168
+T4008,U1277,R5214,Driver Misbehavior,21-May-2025,29-Jul-2025,Resolved,69
+T4009,U1190,R2471,Ride Cancelled,22-Jul-2025,29-Jul-2025,Resolved,7
+T4010,U1503,R5572,Ride Cancelled,04-Jun-2025,29-Jul-2025,Resolved,55
+T4011,U1733,R5062,Other,21-Apr-2025,31-Jul-2025,Resolved,101
+T4012,U1078,R1580,Overcharging,11-Jun-2025,30-Jul-2025,Escalated,49
+T4013,U1548,R6002,Payment Issue,25-Jun-2025,29-Jul-2025,Pending,34
+T4014,U1699,R4960,Payment Issue,24-Apr-2025,29-Jul-2025,Resolved,96
+T4015,U1659,R3960,Overcharging,01-Apr-2025,29-Jul-2025,Resolved,119
+T4016,U1094,R3323,Payment Issue,06-Jul-2025,30-Jul-2025,Pending,24
+T4017,U1626,R5187,Driver Misbehavior,02-Apr-2025,31-Jul-2025,Resolved,120
+T4018,U1452,R5026,Other,09-Mar-2025,30-Jul-2025,Pending,143
+T4019,U1684,R2688,Overcharging,09-Mar-2025,30-Jul-2025,Resolved,143
+T4020,U1633,R3415,Other,08-Feb-2025,30-Jul-2025,Pending,172
+T4021,U1313,R3577,Driver Misbehavior,04-Jul-2025,29-Jul-2025,Resolved,25
+T4022,U1203,R3540,Payment Issue,05-May-2025,29-Jul-2025,Resolved,85
+T4023,U1676,R4551,Overcharging,06-May-2025,31-Jul-2025,Resolved,86
+T4024,U1221,R1924,Driver Misbehavior,08-Feb-2025,30-Jul-2025,Resolved,172
+T4025,U1770,R4394,Driver Misbehavior,24-Mar-2025,29-Jul-2025,Resolved,127
+T4026,U1588,R2570,Other,21-Apr-2025,30-Jul-2025,Resolved,100
+T4027,U1586,R5197,Overcharging,22-Feb-2025,30-Jul-2025,Resolved,158
+T4028,U1733,R5366,Other,23-Feb-2025,29-Jul-2025,Resolved,156
+T4029,U1200,R3354,Other,27-Apr-2025,29-Jul-2025,Resolved,93
+T4030,U1221,R3324,Driver Misbehavior,04-Mar-2025,30-Jul-2025,Resolved,148
+T4031,U1604,R1956,Other,26-May-2025,30-Jul-2025,Resolved,65
+T4032,U1549,R1258,Payment Issue,03-Apr-2025,30-Jul-2025,Pending,118
+T4033,U1429,R5020,Payment Issue,24-May-2025,30-Jul-2025,Resolved,67
+T4034,U1233,R4618,Driver Misbehavior,14-Apr-2025,30-Jul-2025,Resolved,107
+T4035,U1120,R6041,Other,16-Mar-2025,29-Jul-2025,Resolved,135
+T4036,U1560,R5615,Payment Issue,21-May-2025,30-Jul-2025,Resolved,70
+T4037,U1033,R2455,Ride Cancelled,03-Feb-2025,29-Jul-2025,Resolved,176
+T4038,U1665,R5866,Ride Cancelled,26-Mar-2025,30-Jul-2025,Resolved,126
+T4039,U1129,R4381,Other,02-Feb-2025,29-Jul-2025,Resolved,177
+T4040,U1378,R5554,Driver Misbehavior,03-Jun-2025,29-Jul-2025,Resolved,56
+T4041,U1567,R1879,Payment Issue,01-Jul-2025,30-Jul-2025,Resolved,29
+T4042,U1611,R4271,Overcharging,15-Jul-2025,30-Jul-2025,Resolved,15
+T4043,U1134,R5626,Overcharging,21-May-2025,31-Jul-2025,Pending,71
+T4044,U1035,R4473,Payment Issue,30-Jan-2025,31-Jul-2025,Resolved,182
+T4045,U1167,R3993,Other,26-Jul-2025,30-Jul-2025,Resolved,4
+T4046,U1205,R4093,Ride Cancelled,29-Apr-2025,29-Jul-2025,Resolved,91
+T4047,U1474,R1234,Ride Cancelled,26-Mar-2025,29-Jul-2025,Pending,125
+T4048,U1793,R2821,Payment Issue,24-Feb-2025,29-Jul-2025,Resolved,155
+T4049,U1595,R3897,Ride Cancelled,12-Jul-2025,30-Jul-2025,Resolved,18
+T4050,U1074,R5485,Payment Issue,18-Apr-2025,29-Jul-2025,Pending,102
+T4051,U1089,R3511,Driver Misbehavior,06-Feb-2025,30-Jul-2025,Resolved,174
+T4052,U1632,R3588,Ride Cancelled,22-Jul-2025,29-Jul-2025,Resolved,7
+T4053,U1610,R3076,Other,13-May-2025,30-Jul-2025,Pending,78
+T4054,U1324,R3180,Ride Cancelled,27-Jul-2025,30-Jul-2025,Resolved,3
+T4055,U1271,R2746,Payment Issue,12-May-2025,30-Jul-2025,Resolved,79
+T4056,U1074,R1533,Overcharging,06-Feb-2025,30-Jul-2025,Resolved,174
+T4057,U1136,R4760,Ride Cancelled,05-Apr-2025,30-Jul-2025,Pending,116
+T4058,U1260,R3695,Payment Issue,04-Jun-2025,29-Jul-2025,Resolved,55
+T4059,U1211,R3923,Ride Cancelled,02-Feb-2025,31-Jul-2025,Pending,179
+T4060,U1554,R2603,Ride Cancelled,12-Feb-2025,29-Jul-2025,Resolved,167
+T4061,U1609,R2575,Ride Cancelled,01-May-2025,30-Jul-2025,Resolved,90
+T4062,U1797,R2114,Overcharging,17-Feb-2025,29-Jul-2025,Resolved,162
+T4063,U1585,R3711,Payment Issue,10-Jul-2025,31-Jul-2025,Resolved,21
+T4064,U1639,R6195,Driver Misbehavior,04-Jul-2025,29-Jul-2025,Resolved,25
+T4065,U1484,R2676,Other,20-Apr-2025,29-Jul-2025,Pending,100
+T4066,U1543,R3535,Overcharging,19-Jun-2025,29-Jul-2025,Resolved,40
+T4067,U1215,R2923,Other,29-Mar-2025,29-Jul-2025,Resolved,122
+T4068,U1784,R2470,Other,24-Mar-2025,31-Jul-2025,Escalated,129
+T4069,U1363,R5672,Driver Misbehavior,01-Apr-2025,29-Jul-2025,Escalated,119
+T4070,U1066,R4798,Ride Cancelled,25-Jun-2025,30-Jul-2025,Resolved,35
+T4071,U1230,R2897,Driver Misbehavior,07-Apr-2025,29-Jul-2025,Resolved,113
+T4072,U1382,R5234,Other,17-Apr-2025,29-Jul-2025,Resolved,103
+T4073,U1234,R3089,Overcharging,14-Feb-2025,29-Jul-2025,Pending,165
+T4074,U1153,R3283,Other,18-May-2025,30-Jul-2025,Resolved,73
+T4075,U1011,R2492,Other,29-Jun-2025,29-Jul-2025,Resolved,30
+T4076,U1036,R3245,Driver Misbehavior,31-Mar-2025,29-Jul-2025,Resolved,120
+T4077,U1681,R2411,Payment Issue,05-May-2025,29-Jul-2025,Resolved,85
+T4078,U1312,R4105,Other,28-May-2025,31-Jul-2025,Escalated,64
+T4079,U1011,R2305,Payment Issue,08-Feb-2025,30-Jul-2025,Resolved,172
+T4080,U1173,R5468,Ride Cancelled,16-Apr-2025,31-Jul-2025,Escalated,106
+T4081,U1224,R1821,Other,28-Mar-2025,31-Jul-2025,Resolved,125
+T4082,U1154,R2236,Driver Misbehavior,14-Jun-2025,30-Jul-2025,Pending,46
+T4083,U1518,R4348,Ride Cancelled,28-Apr-2025,30-Jul-2025,Resolved,93
+T4084,U1235,R4767,Overcharging,05-May-2025,30-Jul-2025,Pending,86
+T4085,U1037,R5316,Other,13-Jul-2025,29-Jul-2025,Pending,16
+T4086,U1297,R2633,Driver Misbehavior,03-Jun-2025,29-Jul-2025,Resolved,56
+T4087,U1243,R3622,Other,25-Jul-2025,31-Jul-2025,Resolved,6
+T4088,U1122,R6082,Driver Misbehavior,22-Feb-2025,31-Jul-2025,Escalated,159
+T4089,U1491,R5649,Driver Misbehavior,12-Jul-2025,31-Jul-2025,Resolved,19
+T4090,U1666,R3808,Payment Issue,12-Apr-2025,31-Jul-2025,Resolved,110
+T4091,U1297,R1109,Other,29-May-2025,29-Jul-2025,Pending,61
+T4092,U1757,R3244,Driver Misbehavior,18-Feb-2025,30-Jul-2025,Resolved,162
+T4093,U1040,R3931,Driver Misbehavior,04-Feb-2025,29-Jul-2025,Pending,175
+T4094,U1264,R1948,Ride Cancelled,14-Mar-2025,29-Jul-2025,Resolved,137
+T4095,U1107,R1452,Other,08-Feb-2025,31-Jul-2025,Resolved,173
+T4096,U1225,R4523,Ride Cancelled,09-Jul-2025,29-Jul-2025,Resolved,20
+T4097,U1173,R1106,Payment Issue,01-Feb-2025,30-Jul-2025,Resolved,179
+T4098,U1104,R1004,Payment Issue,25-Feb-2025,30-Jul-2025,Pending,155
+T4099,U1337,R1136,Driver Misbehavior,19-Feb-2025,29-Jul-2025,Resolved,160
+T4100,U1693,R1792,Driver Misbehavior,02-Apr-2025,31-Jul-2025,Resolved,120
+T4101,U1604,R4512,Driver Misbehavior,16-Jul-2025,30-Jul-2025,Escalated,14
+T4102,U1630,R2663,Other,12-Jun-2025,29-Jul-2025,Resolved,47
+T4103,U1120,R1414,Other,19-Jun-2025,31-Jul-2025,Resolved,42
+T4104,U1186,R4510,Overcharging,24-Apr-2025,29-Jul-2025,Resolved,96
+T4105,U1780,R1196,Driver Misbehavior,14-Mar-2025,29-Jul-2025,Resolved,137
+T4106,U1527,R4665,Ride Cancelled,04-Mar-2025,29-Jul-2025,Escalated,147
+T4107,U1543,R2519,Overcharging,16-Feb-2025,30-Jul-2025,Resolved,164
+T4108,U1423,R1595,Other,08-Mar-2025,31-Jul-2025,Resolved,145
+T4109,U1345,R2525,Other,19-Jun-2025,31-Jul-2025,Resolved,42
+T4110,U1094,R5796,Driver Misbehavior,24-Jul-2025,30-Jul-2025,Pending,6
+T4111,U1105,R1722,Ride Cancelled,06-Jul-2025,30-Jul-2025,Resolved,24
+T4112,U1686,R3075,Ride Cancelled,11-Apr-2025,31-Jul-2025,Resolved,111
+T4113,U1507,R1093,Payment Issue,07-Jul-2025,29-Jul-2025,Resolved,22
+T4114,U1325,R4046,Driver Misbehavior,24-Jul-2025,31-Jul-2025,Resolved,7
+T4115,U1290,R3894,Other,14-May-2025,31-Jul-2025,Escalated,78
+T4116,U1330,R5209,Driver Misbehavior,30-Jan-2025,31-Jul-2025,Resolved,182
+T4117,U1443,R5936,Driver Misbehavior,12-Jun-2025,29-Jul-2025,Resolved,47
+T4118,U1548,R2147,Payment Issue,17-Jul-2025,29-Jul-2025,Resolved,12
+T4119,U1533,R2574,Payment Issue,09-Feb-2025,29-Jul-2025,Resolved,170
+T4120,U1729,R3304,Overcharging,21-Mar-2025,31-Jul-2025,Resolved,132
+T4121,U1597,R5108,Driver Misbehavior,20-Jul-2025,29-Jul-2025,Resolved,9
+T4122,U1315,R5835,Other,01-Jul-2025,29-Jul-2025,Resolved,28
+T4123,U1041,R4265,Payment Issue,07-Feb-2025,29-Jul-2025,Pending,172
+T4124,U1652,R3601,Overcharging,20-Feb-2025,30-Jul-2025,Escalated,160
+T4125,U1726,R2208,Overcharging,08-Feb-2025,31-Jul-2025,Resolved,173
+T4126,U1671,R3082,Overcharging,30-Mar-2025,30-Jul-2025,Resolved,122
+T4127,U1278,R1249,Other,13-Feb-2025,29-Jul-2025,Pending,166
+T4128,U1682,R1246,Payment Issue,22-Mar-2025,31-Jul-2025,Resolved,131
+T4129,U1159,R4505,Ride Cancelled,03-Apr-2025,29-Jul-2025,Resolved,117
+T4130,U1239,R4237,Other,12-Jun-2025,31-Jul-2025,Resolved,49
+T4131,U1155,R4420,Driver Misbehavior,28-May-2025,30-Jul-2025,Resolved,63
+T4132,U1743,R5223,Ride Cancelled,02-Jul-2025,30-Jul-2025,Resolved,28
+T4133,U1409,R4741,Other,06-Jul-2025,30-Jul-2025,Pending,24
+T4134,U1221,R2987,Payment Issue,13-Apr-2025,29-Jul-2025,Resolved,107
+T4135,U1336,R2372,Overcharging,23-Mar-2025,29-Jul-2025,Resolved,128
+T4136,U1681,R4307,Other,14-Jun-2025,31-Jul-2025,Resolved,47
+T4137,U1284,R4882,Driver Misbehavior,04-Mar-2025,29-Jul-2025,Resolved,147
+T4138,U1385,R2256,Driver Misbehavior,28-Jul-2025,31-Jul-2025,Resolved,3
+T4139,U1754,R6018,Driver Misbehavior,25-Feb-2025,29-Jul-2025,Resolved,154
+T4140,U1357,R4040,Ride Cancelled,23-May-2025,29-Jul-2025,Resolved,67
+T4141,U1673,R5159,Overcharging,29-Apr-2025,31-Jul-2025,Escalated,93
+T4142,U1625,R6125,Other,22-Feb-2025,31-Jul-2025,Pending,159
+T4143,U1421,R3846,Ride Cancelled,23-Feb-2025,31-Jul-2025,Pending,158
+T4144,U1267,R2227,Other,02-Apr-2025,29-Jul-2025,Resolved,118
+T4145,U1090,R2531,Payment Issue,16-Jul-2025,30-Jul-2025,Resolved,14
+T4146,U1295,R5252,Payment Issue,27-Feb-2025,30-Jul-2025,Resolved,153
+T4147,U1356,R1386,Other,25-Jun-2025,31-Jul-2025,Resolved,36
+T4148,U1307,R4680,Ride Cancelled,23-May-2025,30-Jul-2025,Resolved,68
+T4149,U1317,R5966,Driver Misbehavior,21-Jul-2025,30-Jul-2025,Escalated,9
+T4150,U1316,R4797,Ride Cancelled,14-Jul-2025,29-Jul-2025,Pending,15
+T4151,U1301,R3767,Ride Cancelled,22-Jul-2025,30-Jul-2025,Resolved,8
+T4152,U1232,R6177,Other,20-Apr-2025,31-Jul-2025,Pending,102
+T4153,U1583,R3104,Ride Cancelled,02-Jun-2025,29-Jul-2025,Resolved,57
+T4154,U1618,R1070,Payment Issue,26-Apr-2025,30-Jul-2025,Resolved,95
+T4155,U1412,R1496,Other,08-Jun-2025,29-Jul-2025,Resolved,51
+T4156,U1049,R5355,Other,22-Feb-2025,29-Jul-2025,Resolved,157
+T4157,U1360,R2507,Other,11-May-2025,31-Jul-2025,Resolved,81
+T4158,U1513,R3752,Ride Cancelled,12-May-2025,29-Jul-2025,Resolved,78
+T4159,U1501,R2903,Overcharging,17-Mar-2025,30-Jul-2025,Resolved,135
+T4160,U1065,R4992,Driver Misbehavior,22-May-2025,31-Jul-2025,Resolved,70
+T4161,U1485,R1428,Driver Misbehavior,02-May-2025,29-Jul-2025,Resolved,88
+T4162,U1682,R5237,Payment Issue,07-Jun-2025,31-Jul-2025,Resolved,54
+T4163,U1214,R2656,Other,05-May-2025,29-Jul-2025,Resolved,85
+T4164,U1137,R3301,Driver Misbehavior,25-Mar-2025,30-Jul-2025,Resolved,127
+T4165,U1692,R2788,Ride Cancelled,02-Apr-2025,30-Jul-2025,Resolved,119
+T4166,U1722,R5871,Ride Cancelled,29-Jun-2025,29-Jul-2025,Resolved,30
+T4167,U1795,R5411,Ride Cancelled,20-Jun-2025,31-Jul-2025,Resolved,41
+T4168,U1383,R2321,Payment Issue,03-May-2025,29-Jul-2025,Resolved,87
+T4169,U1478,R4834,Other,14-Mar-2025,31-Jul-2025,Pending,139
+T4170,U1001,R2190,Driver Misbehavior,16-Feb-2025,29-Jul-2025,Resolved,163
+T4171,U1668,R4684,Other,22-Mar-2025,29-Jul-2025,Resolved,129
+T4172,U1508,R5446,Other,27-Jun-2025,29-Jul-2025,Resolved,32
+T4173,U1141,R3089,Ride Cancelled,28-Mar-2025,31-Jul-2025,Resolved,125
+T4174,U1027,R5497,Driver Misbehavior,17-Jun-2025,31-Jul-2025,Pending,44
+T4175,U1256,R5486,Payment Issue,15-Feb-2025,30-Jul-2025,Resolved,165
+T4176,U1759,R3435,Other,08-Apr-2025,30-Jul-2025,Resolved,113
+T4177,U1084,R4038,Overcharging,18-May-2025,30-Jul-2025,Resolved,73
+T4178,U1242,R2481,Ride Cancelled,11-Jul-2025,31-Jul-2025,Resolved,20
+T4179,U1205,R3801,Overcharging,18-Jul-2025,30-Jul-2025,Escalated,12
+T4180,U1784,R3860,Payment Issue,18-Mar-2025,30-Jul-2025,Resolved,134
+T4181,U1437,R3526,Payment Issue,07-Jun-2025,29-Jul-2025,Resolved,52
+T4182,U1270,R5653,Payment Issue,04-Jun-2025,31-Jul-2025,Resolved,57
+T4183,U1559,R3485,Payment Issue,21-Jun-2025,30-Jul-2025,Resolved,39
+T4184,U1478,R2248,Driver Misbehavior,15-Jul-2025,29-Jul-2025,Resolved,14
+T4185,U1557,R2266,Overcharging,10-Mar-2025,30-Jul-2025,Resolved,142
+T4186,U1176,R4222,Ride Cancelled,13-Jun-2025,30-Jul-2025,Resolved,47
+T4187,U1419,R3566,Overcharging,14-Feb-2025,29-Jul-2025,Resolved,165
+T4188,U1781,R5409,Driver Misbehavior,13-Feb-2025,31-Jul-2025,Resolved,168
+T4189,U1739,R3862,Other,06-May-2025,30-Jul-2025,Pending,85
+T4190,U1474,R1859,Payment Issue,10-Feb-2025,29-Jul-2025,Resolved,169
+T4191,U1386,R4348,Other,12-Mar-2025,31-Jul-2025,Resolved,141
+T4192,U1253,R5254,Payment Issue,01-Feb-2025,30-Jul-2025,Resolved,179
+T4193,U1245,R2000,Ride Cancelled,09-Jun-2025,31-Jul-2025,Resolved,52
+T4194,U1389,R3202,Payment Issue,12-Mar-2025,30-Jul-2025,Pending,140
+T4195,U1381,R1393,Payment Issue,30-Apr-2025,31-Jul-2025,Resolved,92
+T4196,U1474,R4143,Other,07-Jul-2025,31-Jul-2025,Resolved,24
+T4197,U1533,R1648,Other,14-Apr-2025,31-Jul-2025,Escalated,108
+T4198,U1533,R3919,Other,07-Mar-2025,31-Jul-2025,Resolved,146
+T4199,U1735,R1857,Driver Misbehavior,04-May-2025,31-Jul-2025,Pending,88
+T4200,U1346,R2585,Payment Issue,19-Feb-2025,31-Jul-2025,Resolved,162
+T4201,U1198,R1958,Other,06-Apr-2025,30-Jul-2025,Resolved,115
+T4202,U1230,R2682,Driver Misbehavior,11-Mar-2025,30-Jul-2025,Resolved,141
+T4203,U1433,R2265,Ride Cancelled,07-Jul-2025,29-Jul-2025,Pending,22
+T4204,U1331,R5367,Ride Cancelled,24-May-2025,29-Jul-2025,Resolved,66
+T4205,U1335,R4109,Payment Issue,26-Jun-2025,31-Jul-2025,Resolved,35
+T4206,U1229,R3027,Other,12-May-2025,30-Jul-2025,Resolved,79
+T4207,U1708,R2739,Payment Issue,09-May-2025,31-Jul-2025,Resolved,83
+T4208,U1233,R4156,Payment Issue,15-Jul-2025,30-Jul-2025,Resolved,15
+T4209,U1368,R4873,Payment Issue,31-Mar-2025,29-Jul-2025,Resolved,120
+T4210,U1776,R1148,Driver Misbehavior,26-Jun-2025,29-Jul-2025,Resolved,33
+T4211,U1156,R3686,Payment Issue,31-Mar-2025,31-Jul-2025,Resolved,122
+T4212,U1538,R1931,Ride Cancelled,16-Jun-2025,30-Jul-2025,Resolved,44
+T4213,U1735,R3023,Other,28-Apr-2025,31-Jul-2025,Resolved,94
+T4214,U1201,R2342,Overcharging,06-Jun-2025,29-Jul-2025,Resolved,53
+T4215,U1088,R1297,Overcharging,28-Feb-2025,31-Jul-2025,Resolved,153
+T4216,U1314,R5692,Overcharging,13-Jul-2025,29-Jul-2025,Resolved,16
+T4217,U1169,R1276,Other,07-May-2025,30-Jul-2025,Resolved,84
+T4218,U1436,R6071,Payment Issue,19-Feb-2025,30-Jul-2025,Resolved,161
+T4219,U1293,R3622,Other,26-Jul-2025,29-Jul-2025,Pending,3
+T4220,U1344,R5184,Other,24-Feb-2025,29-Jul-2025,Resolved,155
+T4221,U1362,R4966,Driver Misbehavior,13-Mar-2025,30-Jul-2025,Resolved,139
+T4222,U1179,R3166,Other,27-Jul-2025,31-Jul-2025,Escalated,4
+T4223,U1507,R5378,Driver Misbehavior,10-Apr-2025,31-Jul-2025,Resolved,112
+T4224,U1488,R1228,Ride Cancelled,14-Apr-2025,31-Jul-2025,Resolved,108
+T4225,U1299,R3461,Driver Misbehavior,27-Apr-2025,30-Jul-2025,Pending,94
+T4226,U1534,R5218,Overcharging,17-Jul-2025,30-Jul-2025,Resolved,13
+T4227,U1713,R2734,Driver Misbehavior,30-May-2025,29-Jul-2025,Pending,60
+T4228,U1325,R3077,Ride Cancelled,09-May-2025,31-Jul-2025,Resolved,83
+T4229,U1076,R5113,Other,10-Mar-2025,29-Jul-2025,Pending,141
+T4230,U1222,R3070,Overcharging,30-Jun-2025,29-Jul-2025,Resolved,29
+T4231,U1187,R2061,Driver Misbehavior,17-Apr-2025,31-Jul-2025,Pending,105
+T4232,U1762,R4820,Payment Issue,07-Mar-2025,31-Jul-2025,Resolved,146
+T4233,U1642,R2384,Other,12-Feb-2025,30-Jul-2025,Resolved,168
+T4234,U1477,R3121,Overcharging,24-Mar-2025,30-Jul-2025,Pending,128
+T4235,U1022,R1582,Overcharging,22-Apr-2025,29-Jul-2025,Resolved,98
+T4236,U1036,R5006,Driver Misbehavior,02-Mar-2025,31-Jul-2025,Resolved,151
+T4237,U1017,R5368,Other,12-Jun-2025,29-Jul-2025,Resolved,47
+T4238,U1772,R2503,Other,30-Mar-2025,31-Jul-2025,Resolved,123
+T4239,U1552,R4396,Payment Issue,17-Jul-2025,30-Jul-2025,Resolved,13
